@@ -37,7 +37,7 @@ function Counter({ value, duration = 1400 }) {
 const stats = [
   {
     icon: <Rocket className="w-6 h-6" />,
-    value: '8',
+    value: '7',
     suffix: '+',
     label: 'Projects Built',
     desc: 'Full-stack, AI & Python apps',
@@ -45,10 +45,10 @@ const stats = [
   },
   {
     icon: <Layers className="w-6 h-6" />,
-    value: '6',
+    value: '7',
     suffix: '+',
     label: 'Hackathons & Events',
-    desc: 'Microsoft Office, NIAT & more',
+    desc: 'CipherCop 2026 (3rd Winner), NIAT & more',
     colorClass: 'bg-purple-500/10 text-purple-600 dark:text-purple-400'
   },
   {

@@ -6,7 +6,6 @@ import {
   Compass,
   Share2,
   Activity,
-  Boxes,
   Film,
   Terminal,
   ExternalLink,
@@ -111,22 +110,6 @@ const projects = [
     ]
   },
   {
-    title: 'FlexHarbour',
-    tag: 'Logistics Portal',
-    icon: Boxes,
-    tech: ['HTML', 'CSS', 'Responsive Web Design'],
-    link: 'https://flexharbour.niat.tech',
-    gradient: 'from-purple-500/25 via-pink-500/15 to-purple-900/20',
-    iconColor: 'text-purple-500 dark:text-purple-400',
-    badgeBg: 'bg-purple-500/10 border-purple-500/30',
-    accentColor: 'bg-purple-500',
-    description: [
-      'Modern logistics platform landing page highlighting shipping routes and transit operations.',
-      'Built dynamic interactive price estimation calculator and user testimonial carousels.',
-      'Focused on high-performance animations and clear call-to-action flows.'
-    ]
-  },
-  {
     title: 'Cine Verse',
     tag: 'Python CLI',
     icon: Film,
@@ -159,7 +142,7 @@ export default function Projects() {
         <div className="w-12 h-1 bg-gradient-to-r from-blue-600 to-blue-400 rounded-full mx-auto mt-3" />
       </div>
 
-      {/* Grid - 8 Projects in responsive layout */}
+      {/* Grid - 7 Projects in responsive layout */}
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         {projects.map((project, idx) => {
           const hasLiveOrGithub = !!(project.link || project.githubUrl)

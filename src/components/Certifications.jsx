@@ -2,6 +2,7 @@ import React, { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { ZoomIn, Download, X, Calendar, Building, ExternalLink, ShieldCheck, Award } from 'lucide-react'
 
+import certCipherCop from '../assets/certificates/ciphercop_2026.jpg'
 import certHackWithHyderabad from '../assets/certificates/hackwithhyderabad_3.0.png'
 import certAiAgents from '../assets/certificates/ai_agents_niat.png'
 import certVicodathon from '../assets/certificates/vicodathon_hackathon.png'
@@ -10,6 +11,17 @@ import certBase44 from '../assets/certificates/31e3962a1_BASE44.png'
 import certMasterclass from '../assets/certificates/7dc1b97a4_Masterclass.png'
 
 const certificates = [
+  {
+    title: 'CipherCop 2026 — National Finals (3rd Winner / Runner-Up)',
+    org: 'Telangana Police × BPR&D × IIIT-H × ISB',
+    date: '30 Nov – 1 Dec 2026',
+    venue: 'TGICCC, Banjara Hills, Hyderabad',
+    image: certCipherCop,
+    fileName: 'CipherCop_2026_Certificate_of_Merit.jpg',
+    tag: '3rd Winner • Hackathon',
+    gradient: 'from-amber-500/25 via-blue-600/20 to-indigo-600/20',
+    description: 'CipherCop 2026 is a Police national-level hackathon — 3rd Winner (Runner-Up) in Drone Surveillance & Geospatial Mapping / AI Disaster Response track with Team Centrix at TGICCC, Hyderabad.'
+  },
   {
     title: 'HackWithHyderabad 3.0 — Certificate of Participation',
     org: 'Hack With India × Devnovate',
@@ -171,7 +183,7 @@ export default function Certifications() {
                 </div>
 
                 {cert.description && (
-                  <p className="text-xs text-muted-foreground line-clamp-2 pt-0.5">
+                  <p className="text-xs text-muted-foreground line-clamp-3 pt-0.5">
                     {cert.description}
                   </p>
                 )}
