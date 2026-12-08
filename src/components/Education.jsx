@@ -1,34 +1,38 @@
 import React from 'react'
 import { motion } from 'framer-motion'
-import { GraduationCap, BookOpen, Award, Laptop } from 'lucide-react'
+import { Laptop } from 'lucide-react'
+import auroraLogo from '../assets/education/aurora_logo.png'
+import niatLogo from '../assets/education/niat_logo.png'
 
 const educationEntries = [
   {
     institution: 'Aurora Deemed University',
     degree: 'B.Tech in Computer Science',
-    period: '2024 – Present',
-    description: 'Currently in 2nd Year B.Tech, focusing on data structures, algorithms, advanced database management systems (DBMS), and core software architecture. Active participant in hackathons and technical clubs.',
+    description:
+      'Currently pursuing my second year of B.Tech, continuously learning and developing my technical skills through academic learning and practical activities. Focused on strengthening my knowledge, improving my problem-solving abilities, and building a strong foundation in technology while exploring new opportunities to grow as a future technology professional.',
     borderColor: 'border-blue-500',
-    iconColor: 'bg-blue-500/10 text-blue-600 dark:text-blue-400',
-    icon: <GraduationCap className="w-5 h-5" />
+    logo: auroraLogo,
+    logoAlt: 'Aurora Deemed University logo',
+    containerClass: 'bg-white border border-border/60 shadow-sm p-1.5'
   },
   {
-    institution: 'NIAT (Nxt Wave Institutions of Advanced Technologies)',
-    degree: 'Industry-Ready Software Engineering Certification',
-    period: '2024 – Present',
-    description: 'Acquiring hands-on industry standards in full-stack web architectures, deployment configurations, database management, and building user-centric interfaces. Built several real-world client prototypes.',
+    institution: 'NIAT (NxtWave Institute of Advanced Technology)',
+    degree: 'Industry-Ready Software Engineering',
+    description:
+      'Actively developing industry-oriented technical skills through hands-on learning, practical implementation, and project-based experiences. Passionate about learning new technologies, applying knowledge to real-world challenges, experimenting with modern development tools, and continuously improving my software development abilities.',
     borderColor: 'border-indigo-500',
-    iconColor: 'bg-indigo-500/10 text-indigo-600 dark:text-indigo-400',
-    icon: <BookOpen className="w-5 h-5" />
+    logo: niatLogo,
+    logoAlt: 'NIAT (NxtWave Institute of Advanced Technology) logo',
+    containerClass: 'bg-[#890405] border border-border/60 shadow-sm p-1.5'
   },
   {
-    institution: 'Self-Learning & Workshops',
-    degree: 'Continuous Modern Tech Education',
-    period: 'Ongoing',
-    description: 'Participating in developer conferences, masterclasses, and building utility command line projects. Focusing on AI agents, LLM integrations, and modern JavaScript layout frameworks.',
+    institution: 'Self-Learning & Tech Exploration',
+    degree: 'Continuous Learning, AI Exploration & Technical Growth',
+    description:
+      'Highly passionate about exploring emerging technologies, AI tools, generative AI, and innovative digital solutions. Enjoy experimenting with new tools, discovering modern technologies, and continuously upgrading my skills through self-learning and practical exploration. Actively seeking exposure through hackathons, technology events, workshops, and developer communities while connecting with like-minded people and learning from real-world experiences.',
     borderColor: 'border-purple-500',
-    iconColor: 'bg-purple-500/10 text-purple-600 dark:text-purple-400',
-    icon: <Laptop className="w-5 h-5" />
+    containerClass: 'bg-purple-500/10 text-purple-600 dark:text-purple-400 border border-purple-500/20',
+    icon: <Laptop className="w-6 h-6" />
   }
 ]
 
@@ -70,9 +74,17 @@ export default function Education() {
                   transition={{ duration: 0.5, delay: idx * 0.1, ease: 'easeOut' }}
                   whileHover={{ x: 4 }}
                 >
-                  {/* Icon Box */}
-                  <div className={`w-11 h-11 rounded-xl flex items-center justify-center shrink-0 ${entry.iconColor}`}>
-                    {entry.icon}
+                  {/* Logo / Icon Box */}
+                  <div className={`w-28 h-14 rounded-xl flex items-center justify-center shrink-0 overflow-hidden ${entry.containerClass}`}>
+                    {entry.logo ? (
+                      <img
+                        src={entry.logo}
+                        alt={entry.logoAlt}
+                        className="w-full h-full object-contain"
+                      />
+                    ) : (
+                      entry.icon
+                    )}
                   </div>
 
                   {/* Content Details */}
@@ -81,9 +93,6 @@ export default function Education() {
                       <h3 className="font-display font-bold text-lg text-foreground">
                         {entry.institution}
                       </h3>
-                      <span className="text-xs text-primary font-semibold px-2.5 py-0.5 rounded-full bg-primary/10">
-                        {entry.period}
-                      </span>
                     </div>
 
                     <h4 className="text-primary text-sm font-semibold">
